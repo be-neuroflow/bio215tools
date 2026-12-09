@@ -1,0 +1,13 @@
+Package: palmerid
+Type: Package
+Title: Identify Palmer Penguins from Morphometric Measurements
+Version: 0.1.0
+Authors@R: person("BIO215 Project", "Contributors", role = c("aut", "cre"),
+                  email = "bio215-project@example.org")
+Description: Predicts the species of an adult Palmer Archipelago penguin from
+    bill length, bill depth, flipper length, and body mass. Contains the fitted
+    model and input validation used by the companion Shiny application.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.2.0)
+Imports: MASS, stats, utils

@@ -4,22 +4,16 @@
 bill depth, right flipper length, and body mass. It ships the fitted model used
 by the companion BIO215 Shiny application.
 
-## Install
+## Install from GitHub
 
-Set `repo` to the `owner/repository` slug from the address of this GitHub
-repository and run these commands in R.
+Install the package from its subdirectory in the public repository.
 
 ```r
 install.packages("remotes")
-repo <- "OWNER/REPOSITORY"
-remotes::install_github(repo)
+remotes::install_github("be-neuroflow/bio215tools", subdir = "palmerid")
 ```
 
-For the unpacked project, run `R CMD INSTALL palmerid` from its root instead.
-
-The development package lists an example.org maintainer address in
-DESCRIPTION. Replace it with the project's real maintainer address before
-publishing.
+For the unpacked project, run `R CMD INSTALL palmerid` from the project root.
 
 ## Predict species
 

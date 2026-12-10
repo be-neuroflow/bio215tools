@@ -9,20 +9,14 @@ by the companion BIO215 Shiny application.
 
 ## Install
 
-Set `repo` to the `owner/repository` slug shown in the address of this GitHub
-repository. Then run the following in R.
+Install the package from its subdirectory in the public repository.
 
 ```{r install, eval = FALSE}
 install.packages("remotes")
-repo <- "OWNER/REPOSITORY"
-remotes::install_github(repo)
+remotes::install_github("be-neuroflow/bio215tools", subdir = "palmerid")
 ```
 
 For the unpacked project, run `R CMD INSTALL palmerid` from its root instead.
-
-The development package lists an example.org maintainer address in
-DESCRIPTION. Replace it with the project's real maintainer address before
-publishing.
 
 ## Predict species
 
